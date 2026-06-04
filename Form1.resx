@@ -665,7 +665,7 @@
         AQMGDBgwYMCAAQMGDBgwYMCAAQMGDBj4f5r/Dy2MVkNsQ63CAAAAAElFTkSuQmCC
 </value>
   </data>
-  <data name="pictureBox3.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+  <data name="Result_PB.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         R0lGODlhIANYAvcAAJi47NLc7Ymw8YWt883a7j6E8+vw7UKF7kGF8nSk8kGD9L3R7uHm7Ovt7d7j7bbM
         8UyL8qvE8Ovx8GWa8urs6sHU7crX7uTr7PHt8fDu7mmc81uT81CM9azF70OF8kGC8e7r7Ors5bXM7W2h
@@ -15564,7 +15564,7 @@
         6e/tOx7YkeJIrO7jPEj25l6/xnPjhDiZx4RKiHDHmw/k2e+7gAAAOw==
 </value>
   </data>
-  <data name="pictureBox5.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+  <data name="Live_PB.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         R0lGODlhgAKAAvcAAAD/AAsnTw0pUxIuWxYyYBo3ZR0tWR0/cCJBbydDcyhCaStJgCxLeC5KdjFKcjZV
         izdLbDdRejlTfDpXgDswaUE2cEI+WUJfiENUnURdo0ZcekddW0djikxdrE1Yqk9kh09pslBnilRQoVRf
@@ -27030,7 +27030,7 @@
         oc4DFiHSvWaYMirTFCPMOj01RPDTPz0QAQEAOw==
 </value>
   </data>
-  <data name="pictureBox4.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+  <data name="Load_PB.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         R0lGODlhAAIAAvUJABps/1Cg/1ui/nq6/nu7/yRy/zB5/zZ//zyF/zFt/RNq/0aB/kKM/z96/VCO/kaS
         /1SV/ipn/1eX/1ue/1ib/lmc/1yj/1+l/2in/mCr/0+N/Wut/W61/nG3/22w/3i0/lGP/yp2/jJ9/kmX
