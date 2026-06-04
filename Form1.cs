@@ -11,10 +11,5 @@ namespace Expo_2026
         {
 
         }
-
-        private void button5_Click(object sender, EventArgs e)
-        {
-
-        }
     }
 }
