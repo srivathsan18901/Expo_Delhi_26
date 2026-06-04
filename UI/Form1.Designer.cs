@@ -567,7 +567,7 @@
             // 
             PLCStatus_Lbl.AutoSize = true;
             PLCStatus_Lbl.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold | FontStyle.Italic);
-            PLCStatus_Lbl.Location = new Point(165, 29);
+            PLCStatus_Lbl.Location = new Point(153, 29);
             PLCStatus_Lbl.Name = "PLCStatus_Lbl";
             PLCStatus_Lbl.Size = new Size(47, 17);
             PLCStatus_Lbl.TabIndex = 2;
