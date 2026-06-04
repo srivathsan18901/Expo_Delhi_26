@@ -50,7 +50,7 @@
             groupBox1 = new GroupBox();
             comboBox1 = new ComboBox();
             label2 = new Label();
-            label1 = new Label();
+            CamSts_lbl = new Label();
             Capture_Btn = new Button();
             Load_PB = new PictureBox();
             CnctCam_Btn = new Button();
@@ -153,9 +153,9 @@
             // Result_PB
             // 
             Result_PB.Image = (Image)resources.GetObject("Result_PB.Image");
-            Result_PB.Location = new Point(11, 21);
+            Result_PB.Location = new Point(6, 21);
             Result_PB.Name = "Result_PB";
-            Result_PB.Size = new Size(396, 341);
+            Result_PB.Size = new Size(407, 341);
             Result_PB.SizeMode = PictureBoxSizeMode.StretchImage;
             Result_PB.TabIndex = 0;
             Result_PB.TabStop = false;
@@ -292,7 +292,7 @@
             groupBox1.BackColor = Color.Transparent;
             groupBox1.Controls.Add(comboBox1);
             groupBox1.Controls.Add(label2);
-            groupBox1.Controls.Add(label1);
+            groupBox1.Controls.Add(CamSts_lbl);
             groupBox1.Controls.Add(Capture_Btn);
             groupBox1.Controls.Add(Load_PB);
             groupBox1.Controls.Add(CnctCam_Btn);
@@ -323,14 +323,14 @@
             label2.TabIndex = 5;
             label2.Text = "PICTURE MODE";
             // 
-            // label1
+            // CamSts_lbl
             // 
-            label1.AutoSize = true;
-            label1.Location = new Point(152, 32);
-            label1.Name = "label1";
-            label1.Size = new Size(41, 17);
-            label1.TabIndex = 4;
-            label1.Text = "Status";
+            CamSts_lbl.AutoSize = true;
+            CamSts_lbl.Location = new Point(152, 32);
+            CamSts_lbl.Name = "CamSts_lbl";
+            CamSts_lbl.Size = new Size(41, 17);
+            CamSts_lbl.TabIndex = 4;
+            CamSts_lbl.Text = "Status";
             // 
             // Capture_Btn
             // 
@@ -341,6 +341,7 @@
             Capture_Btn.TabIndex = 3;
             Capture_Btn.Text = "CAPTURE";
             Capture_Btn.UseVisualStyleBackColor = true;
+            Capture_Btn.Click += Capture_Btn_Click;
             // 
             // Load_PB
             // 
@@ -362,6 +363,7 @@
             CnctCam_Btn.TabIndex = 0;
             CnctCam_Btn.Text = "CONNECT";
             CnctCam_Btn.UseVisualStyleBackColor = true;
+            CnctCam_Btn.Click += CnctCam_Btn_Click;
             // 
             // panel3
             // 
@@ -398,6 +400,7 @@
             SavePLC_Btn.TabIndex = 18;
             SavePLC_Btn.Text = "SAVE";
             SavePLC_Btn.UseVisualStyleBackColor = true;
+            SavePLC_Btn.Click += SavePLC_Btn_Click;
             // 
             // Load_Btn
             // 
@@ -408,6 +411,7 @@
             Load_Btn.TabIndex = 17;
             Load_Btn.Text = "LOAD";
             Load_Btn.UseVisualStyleBackColor = true;
+            Load_Btn.Click += Load_Btn_Click;
             // 
             // groupBox6
             // 
@@ -442,6 +446,7 @@
             Write_Btn.TabIndex = 15;
             Write_Btn.Text = "WRITE";
             Write_Btn.UseVisualStyleBackColor = true;
+            Write_Btn.Click += Write_Btn_Click;
             // 
             // Read_Btn
             // 
@@ -452,6 +457,7 @@
             Read_Btn.TabIndex = 7;
             Read_Btn.Text = "READ";
             Read_Btn.UseVisualStyleBackColor = true;
+            Read_Btn.Click += Read_Btn_Click;
             // 
             // ZVal_TB
             // 
@@ -639,7 +645,7 @@
         private Panel panel5;
         private GroupBox groupBox2;
         private Button Capture_Btn;
-        private Label label1;
+        private Label CamSts_lbl;
         private GroupBox groupBox3;
         private Label label2;
         private ComboBox comboBox1;
