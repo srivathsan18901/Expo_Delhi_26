@@ -1,4 +1,6 @@
-﻿namespace Expo_2026.Models
+﻿using OpenCvSharp;
+
+namespace Expo_2026.Models
 {
     public class BoxData
     {
@@ -7,5 +9,7 @@
         public double Z { get; set; }
 
         public bool Found { get; set; }
+
+        public Rect BoundingRect { get; set; }
     }
 }

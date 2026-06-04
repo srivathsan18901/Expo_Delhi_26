@@ -6,33 +6,23 @@ namespace Expo_2026.Services
 {
     public class VisionService
     {
+        private readonly BoxDetectionService _boxDetection;
+
+        public VisionService()
+        {
+            _boxDetection =
+                new BoxDetectionService();
+        }
+
         public BoxData ProcessImage(Bitmap bmp)
         {
-            Mat src = BitmapConverter.ToMat(bmp);
+            Mat src =
+                BitmapConverter.ToMat(bmp);
 
-            Mat gray = new Mat();
-            Cv2.CvtColor(src, gray, ColorConversionCodes.BGR2GRAY);
+            Rect rect =
+                _boxDetection.DetectBox(src);
 
-            Mat thresh = new Mat();
-
-            Cv2.Threshold(
-                gray,
-                thresh,
-                100,
-                255,
-                ThresholdTypes.Binary);
-
-            OpenCvSharp.Point[][] contours;
-            HierarchyIndex[] hierarchy;
-
-            Cv2.FindContours(
-                thresh,
-                out contours,
-                out hierarchy,
-                RetrievalModes.External,
-                ContourApproximationModes.ApproxSimple);
-
-            if (contours.Length == 0)
+            if (rect.Width == 0)
             {
                 return new BoxData()
                 {
@@ -40,15 +30,15 @@ namespace Expo_2026.Services
                 };
             }
 
-            Rect rect =
-                Cv2.BoundingRect(contours[0]);
-
             return new BoxData()
             {
+                Found = true,
+
                 X = rect.X,
                 Y = rect.Y,
-                Z = 150,
-                Found = true
+                Z = rect.Height,
+
+                BoundingRect = rect
             };
         }
     }

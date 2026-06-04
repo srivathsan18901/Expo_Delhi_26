@@ -59,6 +59,7 @@ namespace Expo_2026
 
                 Live_PB.Image = image;
 
+
                 BoxData result =
                     _visionService.ProcessImage(image);
 
@@ -67,6 +68,11 @@ namespace Expo_2026
                     X_TB.Text = result.X.ToString("0.00");
                     Y_TB.Text = result.Y.ToString("0.00");
                     Z_TB.Text = result.Z.ToString("0.00");
+
+                    Result_PB.Image =
+                        DrawDetection(
+                            image,
+                            result.BoundingRect);
                 }
                 else
                 {
@@ -165,6 +171,66 @@ namespace Expo_2026
             {
                 MessageBox.Show(ex.Message);
             }
+        }
+
+        private Bitmap DrawDetection(
+    Bitmap source,
+    OpenCvSharp.Rect detectedRect)
+        {
+            Bitmap result =
+                new Bitmap(source);
+
+            using (Graphics g =
+                   Graphics.FromImage(result))
+            {
+                //----------------------------------
+                // Actual Box (Green)
+                //----------------------------------
+
+                Rectangle actualBox =
+                    new Rectangle(
+                        detectedRect.X,
+                        detectedRect.Y,
+                        detectedRect.Width,
+                        detectedRect.Height);
+
+                g.DrawRectangle(
+                    new Pen(Color.Lime, 4),
+                    actualBox);
+
+                //----------------------------------
+                // Obtained Box (Red)
+                //----------------------------------
+
+                Rectangle obtainedBox =
+                    new Rectangle(
+                        detectedRect.X + 10,
+                        detectedRect.Y + 10,
+                        detectedRect.Width - 20,
+                        detectedRect.Height - 20);
+
+                g.DrawRectangle(
+                    new Pen(Color.Red, 3),
+                    obtainedBox);
+
+                //----------------------------------
+
+                g.DrawString(
+                    "Actual Box",
+                    new Font("Segoe UI", 12),
+                    Brushes.Lime,
+                    actualBox.X,
+                    actualBox.Y - 25);
+
+                g.DrawString(
+                    "Detected Box",
+                    new Font("Segoe UI", 12),
+                    Brushes.Red,
+                    obtainedBox.X,
+                    obtainedBox.Y - 50);
+            }
+
+            return result;
         }
     }
 }
